@@ -1,0 +1,1043 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parvv for Companies — Corporate Events, Conferences & Launches | Dombivali East</title>
+<meta name="description" content="Parvv for Companies — a column-free 25,000 sq ft venue in Dombivali East for conferences, product launches, trainings and annual meetings. Full AV, high-speed Wi-Fi, power backup, GST billing and a single dedicated event manager.">
+<link rel="icon" type="image/png" href="assets/parvv-logo-gold.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+:root{
+  /* Corporate palette — professional navy + azure (replaces the royal wine/gold) */
+  --bg:#0E1828; --bg2:#13223A; --panel:#172B47; --panel2:#1F3960;
+  --line:rgba(124,164,214,0.22); --line2:rgba(124,164,214,0.11);
+  --text:#EAF1FB; --dim:#B6C6DD; --muted:#7E92AD;
+  --gold:#4F93E8; --gold2:#82B4F2; --goldd:#6FA8EC;
+  --wine:#1C3D63; --rani:#E5614E; --emerald:#36B37E;
+  --logo:url('assets/parvv-logo-cream.png');
+}
+[data-theme="light"]{
+  --bg:#F4F7FB; --bg2:#FBFDFF; --panel:#FFFFFF; --panel2:#EAF1F8;
+  --line:rgba(31,72,120,0.16); --line2:rgba(31,72,120,0.08);
+  --text:#0F1F33; --dim:#3C5170; --muted:#6B7E99; --goldd:#2E6BB0;
+  --logo:url('assets/parvv-logo-gold.png');
+}
+body{background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;min-height:100vh;position:relative;overflow-x:hidden;transition:background .5s,color .5s}
+a{color:inherit}
+::selection{background:var(--gold);color:#0E1828}
+img{max-width:100%}
+.wrap{max-width:1320px;margin:0 auto}
+.eyebrow{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.3em;color:var(--goldd);text-transform:uppercase}
+.serif{font-family:'Fraunces',serif}
+.btn-gold{padding:13px 26px;border-radius:48px;border:none;background:var(--gold);color:#0E1828;cursor:pointer;font-family:'DM Sans';font-weight:700;font-size:15px;box-shadow:0 8px 24px rgba(124,164,214,0.32);transition:transform .2s,box-shadow .2s}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(124,164,214,0.45)}
+.btn-ghost{padding:13px 24px;border-radius:48px;border:1px solid var(--line);background:transparent;color:var(--text);cursor:pointer;font-family:'DM Sans';font-weight:600;font-size:15px;transition:border-color .2s,background .2s}
+.btn-ghost:hover{border-color:var(--gold);background:rgba(124,164,214,0.06)}
+
+@keyframes kenburns{0%{transform:scale(1.05)}100%{transform:scale(1.18)}}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes scrollcue{0%{transform:translateY(0);opacity:1}70%{opacity:0}100%{transform:translateY(13px);opacity:0}}
+@keyframes pulseGlow{0%,100%{box-shadow:0 0 0 0 rgba(124,164,214,0.5)}50%{box-shadow:0 0 0 14px rgba(124,164,214,0)}}
+@keyframes spinSlow{to{transform:rotate(360deg)}}
+
+/* ── LOGO INTRO (splash replacement) ── */
+#intro{position:fixed;inset:0;z-index:200;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;background:#0E1828;transition:opacity .7s ease,visibility .7s}
+#intro.gone{opacity:0;visibility:hidden;pointer-events:none}
+#intro .ring{position:absolute;width:min(78vw,420px);aspect-ratio:1;border-radius:50%;border:1px solid var(--line2);opacity:0;animation:introRing 1.1s .15s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes introRing{0%{transform:scale(.4);opacity:0}60%{opacity:.6}100%{transform:scale(1);opacity:.22}}
+#intro .mark{width:min(46vw,210px);aspect-ratio:1;background:url('assets/parvv-logo-gold.png') center/contain no-repeat;opacity:0;transform:scale(.78) rotate(-12deg);filter:drop-shadow(0 18px 50px rgba(0,0,0,.55));animation:introMark 1.25s .1s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes introMark{0%{opacity:0;transform:scale(.78) rotate(-12deg)}55%{opacity:1}100%{opacity:1;transform:scale(1) rotate(0)}}
+#intro .word{font-family:'Fraunces',serif;font-weight:600;font-size:clamp(26px,5vw,40px);letter-spacing:.34em;color:var(--gold);padding-left:.34em;opacity:0;animation:introWord .8s .8s ease forwards}
+#intro .tag{font-family:'JetBrains Mono';font-size:11px;letter-spacing:.3em;color:var(--muted);text-transform:uppercase;opacity:0;animation:introWord .8s 1.05s ease forwards}
+@keyframes introWord{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+#intro .skip{position:absolute;bottom:26px;right:28px;background:none;border:none;color:var(--muted);font-family:'JetBrains Mono';font-size:11px;letter-spacing:.15em;cursor:pointer;text-transform:uppercase;opacity:.7}
+#intro .skip:hover{color:var(--gold)}
+
+/* ── NAV ── */
+nav{position:fixed;top:0;left:0;right:0;z-index:60;display:flex;align-items:center;justify-content:space-between;padding:12px clamp(18px,4vw,52px);backdrop-filter:blur(16px);background:rgba(14,24,40,0.85);border-bottom:1px solid var(--line2);transition:background .4s,padding .3s}
+[data-theme="light"] nav{background:rgba(244,247,251,.9)}
+nav.sc{padding:8px clamp(18px,4vw,52px);background:rgba(14,24,40,.9)}
+[data-theme="light"] nav.sc{background:rgba(244,247,251,.94)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand .lmark{width:42px;height:42px;background:var(--logo) center/contain no-repeat;flex:0 0 auto}
+.brand .lwm{font-family:'Fraunces',serif;font-weight:600;font-size:24px;letter-spacing:.05em;color:var(--text)}
+.nav-r{display:flex;align-items:center;gap:24px}
+.nav-links{display:flex;gap:24px;align-items:center}
+.nav-links a{color:var(--dim);text-decoration:none;font-size:14px;font-weight:500;transition:color .2s}
+.nav-links a:hover{color:var(--gold)}
+.icon-btn{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--gold);cursor:pointer;font-size:15px;display:flex;align-items:center;justify-content:center}
+.enquire{display:flex;align-items:center;gap:7px;padding:10px 16px;border-radius:40px;border:1px solid var(--line);background:transparent;color:var(--text);cursor:pointer;font-family:'DM Sans';font-weight:600;font-size:14px}
+.book-now{padding:10px 18px;border-radius:40px;border:none;background:var(--gold);color:#0E1828;cursor:pointer;font-family:'DM Sans';font-weight:700;font-size:14px;box-shadow:0 6px 20px rgba(124,164,214,0.3)}
+
+/* ── HERO ── */
+header{position:relative;min-height:100vh;width:100%;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.hero-bg{position:absolute;inset:0;z-index:0;background:#0E1828}
+.hero-bg .slide{position:absolute;inset:0;opacity:0;transition:opacity 1.6s ease;overflow:hidden}
+.hero-bg .slide.on{opacity:1}
+.hero-bg .slide img{width:100%;height:100%;object-fit:cover;animation:kenburns 16s linear infinite alternate}
+.hero-scrim{position:absolute;inset:0;z-index:2;background:linear-gradient(180deg,rgba(14,24,40,0.62) 0%,rgba(14,24,40,0.30) 38%,rgba(14,24,40,0.55) 72%,var(--bg) 100%)}
+.hero-in{position:relative;z-index:5;text-align:center;padding:120px 20px 40px;max-width:1080px}
+.hero-badge{display:inline-flex;align-items:center;gap:9px;padding:8px 18px;border-radius:40px;border:1px solid rgba(130,180,242,0.4);background:rgba(14,24,40,0.4);backdrop-filter:blur(6px);margin-bottom:26px}
+.hero-badge span.dot{width:6px;height:6px;border-radius:50%;background:var(--gold)}
+.hero-badge span.t{font-family:'JetBrains Mono';font-size:11px;letter-spacing:.28em;color:#82B4F2;text-transform:uppercase}
+.hero-in h1{font-family:'Fraunces',serif;font-weight:500;font-size:clamp(40px,7.2vw,86px);line-height:1.0;letter-spacing:-0.01em;color:#fff;text-shadow:0 4px 40px rgba(0,0,0,0.5)}
+.hero-in h1 em{font-style:italic;color:var(--gold)}
+.hero-in p.sub{color:rgba(234,241,251,0.9);font-size:clamp(15px,1.9vw,19px);max-width:620px;margin:22px auto 0;line-height:1.6}
+.hero-cta{display:flex;gap:13px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+.hero-cta .btn-gold{padding:15px 30px;font-size:16px;animation:pulseGlow 3s infinite}
+.hero-cta .btn-ghost{padding:15px 26px;font-size:16px;background:rgba(14,24,40,0.4);backdrop-filter:blur(6px);border-color:rgba(234,241,251,0.4);color:#fff;display:flex;align-items:center;gap:9px}
+.claims{display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(16px,3vw,38px);margin-top:52px}
+.claim{display:flex;flex-direction:column;align-items:center;gap:11px;width:104px}
+.claim .ph{width:76px;height:76px;border-radius:50%;overflow:hidden;border:2px solid rgba(130,180,242,0.55);box-shadow:0 6px 18px rgba(0,0,0,0.4)}
+.claim .ph img{width:100%;height:100%;object-fit:cover}
+.claim span{font-family:'JetBrains Mono';font-size:11px;color:#82B4F2;font-weight:500;line-height:1.3;text-align:center}
+.scrollcue{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);z-index:5;display:flex;flex-direction:column;align-items:center;gap:6px}
+.scrollcue span.t{font-family:'JetBrains Mono';font-size:10px;letter-spacing:.3em;color:rgba(130,180,242,0.7)}
+.scrollcue .mouse{width:21px;height:33px;border:1px solid rgba(130,180,242,0.5);border-radius:12px;display:flex;justify-content:center;padding-top:6px}
+.scrollcue .mouse i{width:3px;height:7px;border-radius:3px;background:var(--gold);animation:scrollcue 1.6s infinite;display:block}
+
+/* trust strip */
+.trust{background:var(--bg2);border-bottom:1px solid var(--line2);padding:18px clamp(18px,5vw,52px)}
+.trust-in{max-width:1280px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(16px,4vw,52px);align-items:center}
+.trust-in span{color:var(--dim);font-size:14px;display:flex;align-items:center;gap:9px}
+.trust-in .sep{color:var(--line);font-size:14px}
+.trust-in strong{color:var(--gold)}
+
+section{position:relative}
+.sec{padding:clamp(70px,9vw,118px) clamp(18px,5vw,68px)}
+.sec-head{text-align:center;max-width:680px;margin:0 auto 50px}
+.sec-head h2{font-family:'Fraunces',serif;font-weight:500;font-size:clamp(32px,5vw,56px);line-height:1.05;margin:14px 0 14px;color:var(--text)}
+.sec-head h2 em{font-style:italic;color:var(--gold)}
+.sec-head p{color:var(--dim);font-size:17px;line-height:1.6}
+
+/* reveal */
+[data-reveal]{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+[data-reveal].in{opacity:1;transform:none}
+
+/* ── OCCASIONS (evened-out bento) ── */
+.occ-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.occ{position:relative;border-radius:20px;overflow:hidden;cursor:pointer;border:1px solid var(--line2);grid-column:span 2;height:300px}
+.occ.flag{grid-column:span 4;height:360px}
+.occ.tall{height:360px}
+.occ img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .9s ease}
+.occ:hover img{transform:scale(1.07)}
+.occ .grad{position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,24,40,0.1) 30%,rgba(14,24,40,0.86))}
+.occ .body{position:absolute;bottom:22px;left:22px;right:22px}
+.occ .badge{position:absolute;top:18px;left:18px;display:flex;align-items:center;gap:8px;padding:6px 13px;border-radius:30px;background:rgba(14,24,40,0.45);backdrop-filter:blur(6px);border:1px solid rgba(229,97,78,0.55)}
+.occ .badge i{width:7px;height:7px;border-radius:50%;background:var(--rani);display:block}
+.occ .badge span{font-family:'JetBrains Mono';font-size:11px;color:#fff;letter-spacing:.1em}
+.occ .bar{display:inline-block;width:32px;height:3px;border-radius:3px;background:var(--gold);margin-bottom:11px}
+.occ h3{font-family:'Fraunces',serif;font-weight:600;color:#fff;margin-bottom:5px}
+.occ.flag h3{font-size:32px;margin-bottom:6px}
+.occ h3{font-size:23px}
+.occ p{color:rgba(234,241,251,0.84);font-size:13px}
+.occ.flag p{font-size:14px}
+
+/* ── 3D VENUE TOUR ── */
+#tour{background:var(--bg2);border-top:1px solid var(--line2);border-bottom:1px solid var(--line2)}
+.room-nav{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:26px}
+.room-btn{display:flex;align-items:center;gap:8px;padding:10px 18px;border-radius:40px;border:1px solid var(--line2);background:var(--panel);color:var(--dim);cursor:pointer;font-family:'DM Sans';font-weight:600;font-size:14px;transition:all .25s}
+.room-btn svg{width:16px;height:16px}
+.room-btn.active{border-color:var(--gold);color:#0E1828;background:var(--gold)}
+.room-panel{display:none}
+.room-panel.active{display:block;animation:fadein .5s ease}
+@keyframes fadein{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.tour-stage{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 70px rgba(0,0,0,.4)}
+.tour-screen{position:relative;height:clamp(320px,48vw,520px);overflow:hidden;display:flex;align-items:flex-end}
+.tour-screen{cursor:crosshair}
+.tour-screen img{position:absolute;inset:0;width:100%;height:120%;object-fit:cover;will-change:transform;transform:scale(1.14);transition:transform .18s ease-out}
+.tour-screen .vscrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,24,40,.15) 30%,rgba(14,24,40,.9));z-index:1}
+.tour-orb{position:absolute;top:18px;right:18px;z-index:3;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:rgba(14,24,40,.5);backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:center;color:var(--gold)}
+.tour-orb svg{width:22px;height:22px;animation:spinSlow 18s linear infinite}
+.tour-text{position:relative;z-index:2;padding:clamp(20px,4vw,40px);max-width:560px}
+.tour-text h3{font-family:'Fraunces',serif;font-weight:600;font-size:clamp(24px,3.6vw,38px);color:#fff;margin-bottom:8px}
+.tour-text h3 em{font-style:italic;color:var(--gold)}
+.tour-text p{color:rgba(234,241,251,.86);font-size:15px;line-height:1.55;max-width:460px}
+.tour-hint{display:inline-flex;align-items:center;gap:7px;margin-top:14px;font-family:'JetBrains Mono';font-size:11px;letter-spacing:.05em;color:rgba(130,180,242,.8);padding:6px 12px;border-radius:30px;background:rgba(14,24,40,.45);border:1px solid var(--line2)}
+.tour-hint svg{width:13px;height:13px}
+.tour-bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:14px clamp(16px,3vw,28px);background:var(--panel);border-top:1px solid var(--line2)}
+.tour-bar .lbl{font-family:'JetBrains Mono';font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.tour-ctrl{display:flex;align-items:center;gap:6px;padding:8px 14px;border-radius:30px;border:1px solid var(--line2);background:transparent;color:var(--dim);cursor:pointer;font-family:'DM Sans';font-weight:600;font-size:13px;transition:border-color .2s,color .2s}
+.tour-ctrl:hover{border-color:var(--gold);color:var(--gold)}
+.tour-ctrl svg{width:14px;height:14px}
+.tour-book{margin-left:auto;padding:9px 18px;border-radius:30px;border:none;background:var(--gold);color:#0E1828;cursor:pointer;font-weight:700;font-size:13px;font-family:'DM Sans'}
+.spec-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:18px}
+.spec-item{padding:18px;border-radius:16px;background:var(--panel);border:1px solid var(--line2)}
+.spec-item .k{font-family:'JetBrains Mono';font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--muted)}
+.spec-item .v{font-family:'Fraunces',serif;font-weight:600;font-size:30px;color:var(--gold);margin-top:4px}
+.spec-item .s{color:var(--dim);font-size:12px;margin-top:2px}
+
+/* ── WHY ── */
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.why-card{padding:26px;border-radius:18px;background:var(--panel);border:1px solid var(--line2)}
+.why-card .n{font-family:'JetBrains Mono';color:var(--gold);font-size:13px;margin-bottom:14px}
+.why-card h3{font-family:'Fraunces',serif;font-weight:600;font-size:21px;color:var(--text);margin-bottom:7px}
+.why-card p{color:var(--dim);font-size:14px;line-height:1.55}
+
+/* ── PRICING / CALCULATOR ── */
+#pricing{max-width:1200px;margin:0 auto}
+.calc{display:grid;grid-template-columns:1fr 360px;gap:24px;align-items:start}
+.calc-main{border-radius:22px;border:1px solid var(--line2);background:var(--panel);padding:clamp(20px,3vw,32px)}
+.field{margin-bottom:24px}
+.field>label{display:block;font-family:'JetBrains Mono';font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);margin-bottom:11px}
+.chips{display:flex;flex-wrap:wrap;gap:9px}
+.chip{padding:10px 16px;border-radius:40px;border:1px solid var(--line2);background:transparent;color:var(--dim);cursor:pointer;font-family:'DM Sans';font-weight:600;font-size:13px;transition:all .2s}
+.chip:hover{border-color:var(--line)}
+.chip.sel{border-color:var(--gold);background:rgba(124,164,214,.12);color:var(--gold)}
+.opt-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:11px}
+.opt{position:relative;padding:15px 16px;border-radius:15px;border:1px solid var(--line2);background:var(--bg2);cursor:pointer;transition:border-color .2s,background .2s}
+.opt:hover{border-color:var(--line)}
+.opt.sel{border-color:var(--gold);background:rgba(124,164,214,.08)}
+.opt .on{font-family:'DM Sans';font-weight:700;font-size:15px;color:var(--text)}
+.opt .od{font-size:12px;color:var(--muted);margin-top:2px}
+.opt .op{font-family:'JetBrains Mono';font-size:12px;color:var(--gold);margin-top:8px}
+.opt .chk{position:absolute;top:14px;right:14px;width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line);transition:all .2s}
+.opt.sel .chk{border-color:var(--gold);background:var(--gold);box-shadow:inset 0 0 0 3px var(--panel)}
+.datewrap input[type=date]{width:100%;padding:13px 16px;border-radius:13px;border:1px solid var(--line2);background:var(--bg2);color:var(--text);font-family:'DM Sans';font-size:15px;color-scheme:dark}
+[data-theme="light"] .datewrap input[type=date]{color-scheme:light}
+.datewrap input.err{border-color:var(--rani)}
+.date-note{font-size:12px;color:var(--muted);margin-top:7px;min-height:14px}
+.date-note.err{color:var(--rani)}
+.surge-badge{display:none;align-items:center;gap:7px;margin-top:11px;padding:8px 13px;border-radius:30px;background:rgba(229,97,78,.14);border:1px solid rgba(229,97,78,.4);color:var(--rani);font-size:12px;font-weight:600;width:fit-content}
+.surge-badge svg{width:14px;height:14px}
+/* sidebar */
+.sb{border-radius:22px;border:1px solid var(--line);background:var(--panel2);padding:26px;position:sticky;top:90px}
+.sb h4{font-family:'Fraunces',serif;font-weight:600;font-size:20px;color:var(--text);margin-bottom:4px}
+.sb .sbsub{font-size:13px;color:var(--muted);margin-bottom:18px}
+.sb-row{display:flex;justify-content:space-between;align-items:center;padding:9px 0;border-bottom:1px solid var(--line2);font-size:14px}
+.sb-row .k{color:var(--muted)}
+.sb-row .v{color:var(--text);font-weight:600;font-family:'JetBrains Mono';font-size:13px}
+.sb-row .v.em{color:var(--muted);font-weight:400}
+.sb-surge .v{color:var(--rani)}
+.sb-total{display:flex;justify-content:space-between;align-items:baseline;margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}
+.sb-total .l{font-weight:700;color:var(--text);font-size:15px}
+.sb-total .vv{font-family:'Fraunces',serif;font-weight:600;font-size:34px;color:var(--gold)}
+.sb-adv{font-size:12px;color:var(--muted);text-align:right;margin-top:4px;min-height:16px}
+.sb-box{display:none;margin-top:14px;padding:12px 14px;border-radius:13px;background:rgba(229,97,78,.1);border:1px solid rgba(229,97,78,.3);font-size:12.5px;line-height:1.5;color:var(--dim)}
+.sb-box strong{color:var(--rani)}
+.sb .btn-gold{width:100%;margin-top:18px;justify-content:center;display:block}
+.sb-emi{display:flex;align-items:center;gap:9px;margin-top:14px;padding:11px 13px;border-radius:13px;background:var(--bg2);border:1px solid var(--line2);font-size:12px;color:var(--dim)}
+.sb-emi svg{width:16px;height:16px;color:var(--gold);flex:0 0 auto}
+.tiers-note{text-align:center;margin-top:30px;color:var(--muted);font-size:14px}
+.tiers-note a{color:var(--gold);cursor:pointer;font-weight:600}
+/* tier selector */
+.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:40px;align-items:stretch}
+.tier{position:relative;border-radius:22px;border:1px solid var(--line2);background:var(--panel);overflow:hidden;display:flex;flex-direction:column}
+.tier.silver{border-color:var(--gold);box-shadow:0 18px 50px rgba(124,164,214,.16)}
+.tier .cap{height:5px}
+.tier.silver .cap{background:var(--gold)}
+.tier.gold .cap{background:#9AA0A8}
+.tier.plat .cap{background:var(--rani)}
+.tier-in{padding:26px;display:flex;flex-direction:column;flex:1}
+.tier .mode{position:absolute;top:16px;right:16px;padding:5px 12px;border-radius:30px;font-family:'JetBrains Mono';font-size:10px;letter-spacing:.08em;font-weight:600}
+.tier.silver .mode{background:var(--gold);color:#0E1828}
+.tier.gold .mode,.tier.plat .mode{background:rgba(229,97,78,.16);color:var(--rani);border:1px solid rgba(229,97,78,.4)}
+.tier .nm{font-family:'JetBrains Mono';font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.tier.silver .nm{color:var(--gold)}
+.tier .pr{font-family:'Fraunces',serif;font-weight:600;font-size:34px;color:var(--text);margin:8px 0 2px}
+.tier .pr small{font-size:14px;color:var(--muted);font-family:'DM Sans'}
+.tier .pr.byq{font-size:26px;color:var(--gold)}
+.tier .ds{color:var(--muted);font-size:13px;margin-bottom:18px}
+.tier .feat{display:flex;flex-direction:column;gap:10px;margin-bottom:22px}
+.tier .feat div{display:flex;gap:9px;color:var(--dim);font-size:13.5px;line-height:1.4}
+.tier .feat .ck{color:var(--gold);flex:0 0 auto}
+.tier.plat .feat .ck{color:var(--rani)}
+.tier .tbtn{margin-top:auto;width:100%;padding:13px;border-radius:40px;cursor:pointer;font-family:'DM Sans';font-weight:700;font-size:14px;border:none}
+.tier.silver .tbtn{background:var(--gold);color:#0E1828}
+.tier.gold .tbtn,.tier.plat .tbtn{background:transparent;border:1px solid var(--line);color:var(--text);font-weight:600}
+.tier.gold .tbtn:hover,.tier.plat .tbtn:hover{border-color:var(--gold);color:var(--gold)}
+.calc-label{display:flex;align-items:center;gap:12px;margin-bottom:20px;flex-wrap:wrap}
+.calc-label .pill{display:inline-flex;align-items:center;gap:7px;padding:7px 14px;border-radius:30px;background:var(--gold);color:#0E1828;font-family:'JetBrains Mono';font-size:11px;font-weight:600;letter-spacing:.06em}
+.calc-label .lt{font-family:'Fraunces',serif;font-size:20px;font-weight:600;color:var(--text)}
+.calc-label .lt em{font-style:italic;color:var(--gold)}
+
+/* APP CTA */
+#app{background:var(--panel);border-top:1px solid var(--line2)}
+.app-grid{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 0.78fr;gap:clamp(30px,5vw,60px);align-items:center}
+.app-grid h2{font-family:'Fraunces',serif;font-weight:500;font-size:clamp(30px,4.4vw,52px);line-height:1.05;margin:14px 0 16px;color:var(--text)}
+.app-grid h2 em{font-style:italic;color:var(--gold)}
+.app-grid p.lead{color:var(--dim);font-size:17px;line-height:1.65;margin-bottom:24px}
+.store-row{display:flex;gap:13px;flex-wrap:wrap;margin-bottom:18px}
+.store-btn{display:flex;align-items:center;gap:10px;padding:13px 22px;border-radius:14px;border:1px solid var(--line);background:var(--bg);color:var(--text);cursor:pointer}
+.store-btn svg{width:20px;height:20px}
+.store-btn .sb1{font-size:10px;color:var(--muted);display:block}
+.store-btn .sb2{font-weight:700;font-size:15px}
+.phone{width:268px;height:540px;border-radius:42px;background:#120307;border:2px solid var(--line);padding:9px;box-shadow:0 40px 80px rgba(0,0,0,0.45);animation:floaty 6s ease-in-out infinite;margin:0 auto}
+.phone-in{width:100%;height:100%;border-radius:34px;overflow:hidden;position:relative;background:var(--bg)}
+.phone-notch{position:absolute;top:0;left:50%;transform:translateX(-50%);width:108px;height:24px;background:#120307;border-radius:0 0 16px 16px;z-index:3}
+
+/* FOOTER */
+footer{padding:clamp(48px,6vw,72px) clamp(18px,5vw,68px) 34px;border-top:1px solid var(--line2);background:var(--bg)}
+.foot-grid{max-width:1320px;margin:0 auto;display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:34px}
+.foot-brand{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.foot-brand .lmark{width:40px;height:40px;background:var(--logo) center/contain no-repeat}
+.foot-brand .lwm{font-family:'Fraunces',serif;font-weight:600;font-size:22px;letter-spacing:.05em;color:var(--text)}
+.foot-grid p{color:var(--muted);font-size:14px;max-width:300px;line-height:1.6}
+.foot-col .h{font-family:'JetBrains Mono';font-size:11px;letter-spacing:.2em;color:var(--muted);margin-bottom:15px}
+.foot-col .links{display:flex;flex-direction:column;gap:10px}
+.foot-col a,.foot-col span,.foot-col button{color:var(--dim);text-decoration:none;font-size:14px;background:none;border:none;text-align:left;padding:0;cursor:pointer;font-family:'DM Sans'}
+.foot-col button{color:var(--emerald);font-weight:600}
+.foot-base{max-width:1320px;margin:34px auto 0;padding-top:22px;border-top:1px solid var(--line2);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.foot-base span{color:var(--muted);font-size:13px}
+
+/* CONCIERGE */
+.concierge{position:fixed;right:20px;bottom:20px;z-index:80;display:flex;flex-direction:column;align-items:flex-end;gap:13px}
+.chat-panel{display:none;width:326px;max-width:88vw;height:440px;border-radius:20px;background:var(--panel);border:1px solid var(--line);box-shadow:0 30px 70px rgba(0,0,0,0.5);flex-direction:column;overflow:hidden}
+.chat-panel.open{display:flex}
+.chat-head{padding:15px 17px;background:var(--wine);display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--line2)}
+.chat-av{width:38px;height:38px;border-radius:50%;background:var(--gold);display:flex;align-items:center;justify-content:center;font-family:'Fraunces',serif;font-weight:600;color:#0E1828}
+.chat-head .nm{font-weight:700;color:#fff;font-size:15px}
+.chat-head .st{font-size:11px;color:#54E08A;display:flex;align-items:center;gap:5px}
+.chat-head .st i{width:6px;height:6px;border-radius:50%;background:#54E08A;display:block}
+.chat-x{margin-left:auto;background:none;border:none;color:#fff;cursor:pointer;font-size:22px;line-height:1}
+.chat-body{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px}
+.msg{max-width:80%;padding:10px 14px;border-radius:14px;font-size:14px;line-height:1.45}
+.msg.bot{align-self:flex-start;background:var(--panel2);color:var(--text)}
+.msg.user{align-self:flex-end;background:var(--gold);color:#0E1828}
+.chat-quick{padding:11px;border-top:1px solid var(--line2);display:flex;flex-wrap:wrap;gap:8px}
+.chat-quick button{padding:8px 12px;border-radius:30px;border:1px solid var(--line);background:transparent;color:var(--dim);cursor:pointer;font-size:12px;font-family:'DM Sans'}
+.chat-quick button.wa{border:none;background:var(--emerald);color:#fff}
+.chat-fab{width:60px;height:60px;border-radius:50%;border:none;background:var(--gold);box-shadow:0 12px 30px rgba(124,164,214,0.4);cursor:pointer;display:flex;align-items:center;justify-content:center;color:#0E1828}
+.chat-fab svg{width:27px;height:27px}
+
+/* MODAL */
+.modal{display:none;position:fixed;inset:0;z-index:90;background:rgba(12,4,8,0.8);backdrop-filter:blur(8px);align-items:center;justify-content:center;padding:20px}
+.modal.open{display:flex}
+.modal-card{width:440px;max-width:100%;border-radius:24px;background:var(--panel);border:1px solid var(--line);overflow:hidden;box-shadow:0 40px 90px rgba(0,0,0,0.6)}
+.modal-hd{height:150px;position:relative;overflow:hidden}
+.modal-hd img{width:100%;height:100%;object-fit:cover}
+.modal-hd .s{position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,24,40,0.2),rgba(14,24,40,0.75))}
+.modal-x{position:absolute;top:14px;right:16px;background:rgba(14,24,40,0.5);border:none;color:#fff;width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:20px}
+.modal-body{padding:30px;text-align:center}
+.modal-body h3{font-family:'Fraunces',serif;font-weight:600;font-size:26px;color:var(--text);margin-bottom:8px}
+.modal-body p{color:var(--dim);font-size:15px;margin-bottom:24px}
+.modal-stores{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.modal-stores a{flex:1;min-width:140px;padding:14px;border-radius:14px;text-decoration:none;font-weight:700;font-size:14px}
+.modal-stores .a1{background:var(--gold);color:#0E1828}
+.modal-stores .a2{border:1px solid var(--line);color:var(--text)}
+.modal-wa{margin-top:16px;background:none;border:none;color:var(--emerald);cursor:pointer;font-size:14px;font-family:'DM Sans';font-weight:600}
+
+/* ── ENQUIRY MODAL (verified form) ── */
+.eq-modal{display:none;position:fixed;inset:0;z-index:120;background:rgba(12,4,8,0.82);backdrop-filter:blur(9px);align-items:center;justify-content:center;padding:20px;overflow-y:auto}
+.eq-modal.open{display:flex}
+.eq-card{width:560px;max-width:100%;border-radius:24px;background:var(--panel);border:1px solid var(--line);box-shadow:0 50px 110px rgba(0,0,0,0.65);overflow:hidden;margin:auto;position:relative;animation:fadein .4s ease}
+.eq-hd{padding:26px 30px 22px;background:var(--wine);position:relative}
+[data-theme="light"] .eq-hd{background:var(--wine)}
+.eq-hd .ek{font-family:'JetBrains Mono';font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold2)}
+.eq-hd h3{font-family:'Fraunces',serif;font-weight:600;font-size:25px;color:#fff;margin-top:7px;line-height:1.15}
+.eq-hd p{color:rgba(234,241,251,0.78);font-size:13.5px;margin-top:6px;line-height:1.5}
+.eq-x{position:absolute;top:18px;right:18px;background:rgba(14,24,40,0.4);border:none;color:#fff;width:34px;height:34px;border-radius:50%;cursor:pointer;font-size:21px;line-height:1}
+.eq-x:hover{background:rgba(14,24,40,0.7)}
+.eq-steps{display:flex;gap:7px;margin-top:18px}
+.eq-steps i{flex:1;height:3px;border-radius:3px;background:rgba(234,241,251,0.22)}
+.eq-steps i.on{background:var(--gold)}
+.eq-body{padding:26px 30px 30px;max-height:62vh;overflow-y:auto}
+.eq-page{display:none}
+.eq-page.active{display:block;animation:fadein .4s ease}
+.eq-grid2{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.eq-f{margin-bottom:15px}
+.eq-f.full{grid-column:1/-1}
+.eq-f label{display:block;font-family:'JetBrains Mono';font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.eq-f label .req{color:var(--rani)}
+label .opt{position:static;display:inline;margin-left:7px;padding:0;border:0;background:none;border-radius:0;box-shadow:none;color:var(--muted);text-transform:none;letter-spacing:0;font-family:'DM Sans';font-size:11px;font-weight:500;opacity:.8;cursor:default}
+.eq-f input,.eq-f select,.eq-f textarea{width:100%;padding:12px 14px;border-radius:12px;border:1px solid var(--line2);background:var(--bg2);color:var(--text);font-family:'DM Sans';font-size:15px;transition:border-color .2s}
+.eq-f textarea{resize:vertical;min-height:74px;font-size:14px}
+.eq-f input:focus,.eq-f select:focus,.eq-f textarea:focus{outline:none;border-color:var(--gold)}
+.eq-f input.err,.eq-f select.err{border-color:var(--rani)}
+.eq-f select{color-scheme:dark;cursor:pointer}
+[data-theme="light"] .eq-f select,[data-theme="light"] .eq-f input[type=date]{color-scheme:light}
+.eq-f .emsg{font-size:11.5px;color:var(--rani);margin-top:5px;min-height:13px}
+.eq-phone-row{display:flex;gap:9px}
+.eq-phone-row .cc{flex:0 0 74px;text-align:center}
+.eq-chips{display:flex;flex-wrap:wrap;gap:8px}
+.eq-chip{padding:9px 15px;border-radius:40px;border:1px solid var(--line2);background:transparent;color:var(--dim);cursor:pointer;font-family:'DM Sans';font-weight:600;font-size:13px;transition:all .2s}
+.eq-chip:hover{border-color:var(--line)}
+.eq-chip.sel{border-color:var(--gold);background:rgba(124,164,214,.12);color:var(--gold)}
+.eq-optional-toggle{display:flex;align-items:center;gap:8px;margin:4px 0 16px;background:none;border:none;color:var(--gold);cursor:pointer;font-family:'DM Sans';font-weight:600;font-size:13.5px;padding:0}
+.eq-optional-toggle svg{width:15px;height:15px;transition:transform .25s}
+.eq-optional-toggle.open svg{transform:rotate(45deg)}
+.eq-optional{display:none}
+.eq-optional.show{display:block}
+.eq-foot{padding:18px 30px;border-top:1px solid var(--line2);display:flex;align-items:center;gap:12px;background:var(--bg2)}
+.eq-foot .back{background:none;border:none;color:var(--muted);cursor:pointer;font-family:'DM Sans';font-weight:600;font-size:14px;display:flex;align-items:center;gap:6px}
+.eq-foot .back:hover{color:var(--text)}
+.eq-foot .btn-gold{margin-left:auto}
+.eq-note{font-size:11.5px;color:var(--muted);line-height:1.5;display:flex;gap:7px;align-items:flex-start;margin-top:4px}
+.eq-note svg{width:14px;height:14px;color:var(--gold);flex:0 0 auto;margin-top:1px}
+/* OTP step */
+.otp-to{text-align:center;color:var(--dim);font-size:14.5px;line-height:1.55;margin-bottom:22px}
+.otp-to strong{color:var(--text)}
+.otp-inputs{display:flex;gap:10px;justify-content:center;margin-bottom:14px}
+.otp-inputs input{width:48px;height:56px;text-align:center;font-size:24px;font-family:'Fraunces',serif;font-weight:600;border-radius:13px;border:1px solid var(--line2);background:var(--bg2);color:var(--text)}
+.otp-inputs input:focus{outline:none;border-color:var(--gold)}
+.otp-inputs input.err{border-color:var(--rani)}
+.otp-demo{text-align:center;font-family:'JetBrains Mono';font-size:12px;color:var(--gold);background:rgba(124,164,214,.1);border:1px dashed var(--line);border-radius:12px;padding:10px;margin-bottom:14px}
+.otp-msg{text-align:center;font-size:13px;min-height:18px;margin-bottom:8px}
+.otp-msg.err{color:var(--rani)}
+.otp-msg.ok{color:var(--emerald)}
+.otp-resend{text-align:center;font-size:13px;color:var(--muted)}
+.otp-resend button{background:none;border:none;color:var(--gold);cursor:pointer;font-family:'DM Sans';font-weight:600;font-size:13px}
+.otp-resend button:disabled{color:var(--muted);cursor:default}
+/* success */
+.eq-success{text-align:center;padding:14px 0 6px}
+.eq-success .tick{width:74px;height:74px;border-radius:50%;background:rgba(54,179,126,.14);border:1px solid rgba(54,179,126,.5);display:flex;align-items:center;justify-content:center;margin:0 auto 20px}
+.eq-success .tick svg{width:36px;height:36px;color:var(--emerald)}
+.eq-success h3{font-family:'Fraunces',serif;font-weight:600;font-size:26px;color:var(--text);margin-bottom:10px}
+.eq-success p{color:var(--dim);font-size:14.5px;line-height:1.6;max-width:400px;margin:0 auto 22px}
+.eq-success .sct{display:flex;gap:11px;justify-content:center;flex-wrap:wrap}
+.verified-pill{display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:30px;background:rgba(54,179,126,.14);border:1px solid rgba(54,179,126,.45);color:var(--emerald);font-family:'JetBrains Mono';font-size:11px;font-weight:600;margin-bottom:14px}
+.verified-pill svg{width:13px;height:13px}
+
+/* ── 15s POPUP ── */
+.peek{position:fixed;left:20px;bottom:20px;z-index:85;width:340px;max-width:calc(100vw - 40px);border-radius:20px;background:var(--panel);border:1px solid var(--line);box-shadow:0 30px 70px rgba(0,0,0,0.5);overflow:hidden;transform:translateY(140%);transition:transform .55s cubic-bezier(.2,.8,.2,1);opacity:0}
+.peek.show{transform:translateY(0);opacity:1}
+.peek-img{height:118px;position:relative;overflow:hidden}
+.peek-img img{width:100%;height:100%;object-fit:cover}
+.peek-img .s{position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,24,40,0.15),rgba(14,24,40,0.7))}
+.peek-x{position:absolute;top:11px;right:12px;background:rgba(14,24,40,0.55);border:none;color:#fff;width:28px;height:28px;border-radius:50%;cursor:pointer;font-size:17px;line-height:1;z-index:2}
+.peek-tag{position:absolute;bottom:11px;left:14px;z-index:2;font-family:'JetBrains Mono';font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold2)}
+.peek-body{padding:17px 18px 18px}
+.peek-body h4{font-family:'Fraunces',serif;font-weight:600;font-size:19px;color:var(--text);line-height:1.2;margin-bottom:6px}
+.peek-body p{color:var(--dim);font-size:13px;line-height:1.5;margin-bottom:14px}
+.peek-cta{display:flex;gap:9px}
+.peek-cta button{flex:1;padding:11px;border-radius:30px;cursor:pointer;font-family:'DM Sans';font-weight:700;font-size:13px;border:none}
+.peek-cta .p1{background:var(--gold);color:#0E1828}
+.peek-cta .p2{background:transparent;border:1px solid var(--line);color:var(--text);font-weight:600}
+.peek-cta .p2:hover{border-color:var(--gold);color:var(--gold)}
+
+/* ── WHAT WE OFFER ── */
+.offer-tabs{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:34px}
+.offer-tab{display:flex;align-items:center;gap:9px;padding:11px 22px;border-radius:40px;border:1px solid var(--line2);background:var(--panel);color:var(--dim);cursor:pointer;font-family:'DM Sans';font-weight:600;font-size:15px;transition:all .25s}
+.offer-tab svg{width:18px;height:18px}
+.offer-tab.active{border-color:var(--gold);color:#0E1828;background:var(--gold)}
+.offer-pane{display:none}
+.offer-pane.active{display:block;animation:fadein .5s ease}
+.offer-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.offer-card{border-radius:18px;background:var(--panel);border:1px solid var(--line2);overflow:hidden;display:flex;flex-direction:column}
+.offer-card .pic{height:172px;position:relative;overflow:hidden;background:var(--bg2)}
+.offer-card .pic img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+.offer-card:hover .pic img{transform:scale(1.06)}
+.offer-card .pic .tag{position:absolute;top:14px;left:14px;display:inline-flex;align-items:center;gap:7px;padding:6px 13px;border-radius:30px;background:rgba(14,24,40,0.55);backdrop-filter:blur(6px);border:1px solid var(--line2);font-family:'JetBrains Mono';font-size:10.5px;letter-spacing:.1em;color:var(--gold2)}
+.offer-card .ci{padding:22px;flex:1;display:flex;flex-direction:column}
+.offer-card h3{font-family:'Fraunces',serif;font-weight:600;font-size:21px;color:var(--text);margin-bottom:9px}
+.offer-card p{color:var(--dim);font-size:14px;line-height:1.55;margin-bottom:14px}
+.offer-list{display:flex;flex-direction:column;gap:9px;margin-top:auto}
+.offer-list div{display:flex;gap:10px;color:var(--dim);font-size:13.5px;line-height:1.45;align-items:flex-start}
+.offer-list .ck{color:var(--gold);flex:0 0 auto;margin-top:2px}
+.offer-list .ck svg{width:15px;height:15px;display:block}
+.diet{display:inline-flex;align-items:center;gap:6px;padding:4px 11px;border-radius:30px;font-family:'JetBrains Mono';font-size:11px;font-weight:600;margin-right:8px;margin-top:4px}
+.diet i{width:9px;height:9px;border-radius:2px;display:block}
+.diet.veg{background:rgba(54,179,126,.13);color:var(--emerald);border:1px solid rgba(54,179,126,.4)}
+.diet.veg i{background:var(--emerald);border-radius:50%}
+.diet.non{background:rgba(229,97,78,.13);color:var(--rani);border:1px solid rgba(229,97,78,.4)}
+.diet.non i{background:var(--rani);border-radius:50%}
+
+/* ── WHY CHOOSE US (practical) ── */
+.choose-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.choose-card{padding:26px;border-radius:18px;background:var(--panel);border:1px solid var(--line2);transition:border-color .25s,transform .25s}
+.choose-card:hover{border-color:var(--line);transform:translateY(-3px)}
+.choose-ic{width:48px;height:48px;border-radius:13px;background:rgba(124,164,214,.1);border:1px solid var(--line2);display:flex;align-items:center;justify-content:center;color:var(--gold);margin-bottom:16px}
+.choose-ic svg{width:23px;height:23px}
+.choose-card h3{font-family:'Fraunces',serif;font-weight:600;font-size:19px;color:var(--text);margin-bottom:7px}
+.choose-card p{color:var(--dim);font-size:13.5px;line-height:1.55}
+
+/* ── HOW WE HELP ── */
+#help{background:var(--bg2);border-top:1px solid var(--line2);border-bottom:1px solid var(--line2)}
+.help-grid{display:grid;grid-template-columns:0.92fr 1.08fr;gap:clamp(30px,5vw,56px);align-items:center}
+.help-lead h2{font-family:'Fraunces',serif;font-weight:500;font-size:clamp(30px,4.4vw,50px);line-height:1.06;margin:14px 0 16px;color:var(--text)}
+.help-lead h2 em{font-style:italic;color:var(--gold)}
+.help-lead p{color:var(--dim);font-size:16px;line-height:1.65;margin-bottom:18px}
+.help-lead .hbtns{display:flex;gap:12px;flex-wrap:wrap;margin-top:6px}
+.help-vendors{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.vend{padding:18px;border-radius:15px;background:var(--panel);border:1px solid var(--line2);display:flex;flex-direction:column;gap:8px}
+.vend .vic{width:38px;height:38px;border-radius:11px;background:rgba(124,164,214,.1);display:flex;align-items:center;justify-content:center;color:var(--gold)}
+.vend .vic svg{width:19px;height:19px}
+.vend .vn{font-family:'DM Sans';font-weight:700;font-size:14.5px;color:var(--text)}
+.vend .vd{color:var(--muted);font-size:12.5px;line-height:1.45}
+.help-strip{grid-column:1/-1;margin-top:20px;display:flex;align-items:center;gap:13px;flex-wrap:wrap;padding:16px 20px;border-radius:15px;background:rgba(124,164,214,.07);border:1px solid var(--line2)}
+.help-strip svg{width:22px;height:22px;color:var(--gold);flex:0 0 auto}
+.help-strip span{color:var(--dim);font-size:14px;line-height:1.5}
+.help-strip strong{color:var(--gold)}
+
+/* ── ESTIMATE GATE ── */
+.gate-wrap{position:relative}
+.gate-veil{display:none;position:absolute;inset:0;z-index:4;border-radius:22px;background:rgba(14,24,40,0.55);backdrop-filter:blur(7px);flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:26px;gap:6px}
+[data-theme="light"] .gate-veil{background:rgba(244,247,251,0.6)}
+.gate-veil.on{display:flex}
+.gate-veil .gl{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--panel);display:flex;align-items:center;justify-content:center;color:var(--gold);margin-bottom:6px}
+.gate-veil .gl svg{width:22px;height:22px}
+.gate-veil h4{font-family:'Fraunces',serif;font-weight:600;font-size:21px;color:var(--text)}
+.gate-veil p{color:var(--dim);font-size:13.5px;line-height:1.5;max-width:280px}
+.gate-veil .btn-gold{margin-top:10px}
+.sb-locked .sb-total .vv,.sb-locked #sb-adv{filter:blur(9px);opacity:.6;user-select:none}
+
+@media(max-width:980px){
+  .calc{grid-template-columns:1fr}
+  .sb{position:static}
+  .app-grid{grid-template-columns:1fr}
+  .nav-links{display:none}
+  .why-grid{grid-template-columns:repeat(2,1fr)}
+  .tiers{grid-template-columns:1fr}
+  .offer-grid{grid-template-columns:1fr}
+  .choose-grid{grid-template-columns:repeat(2,1fr)}
+  .help-grid{grid-template-columns:1fr}
+  .help-vendors{grid-template-columns:1fr 1fr}
+}
+@media(max-width:760px){
+  .occ-grid{grid-template-columns:1fr}
+  .occ,.occ.flag,.occ.tall{grid-column:span 1;height:300px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .spec-strip{grid-template-columns:repeat(2,1fr)}
+  .opt-grid{grid-template-columns:1fr}
+  .why-grid{grid-template-columns:1fr}
+  .choose-grid{grid-template-columns:1fr}
+  .eq-grid2{grid-template-columns:1fr}
+  /* enquiry modal — keep the phone row + OTP boxes from overflowing narrow screens */
+  .eq-hd{padding:22px 20px 18px}
+  .eq-body{padding:22px 20px 24px}
+  .eq-foot{padding:16px 20px}
+  .eq-phone-row{flex-wrap:wrap}
+  .eq-phone-row input{min-width:0}
+  .eq-phone-row .verify-btn{flex:1 0 100%;padding:11px}
+  .otp-inputs{gap:6px}
+  .otp-inputs input{flex:1 1 0;width:auto;min-width:0;max-width:48px;height:50px;font-size:20px;padding:0}
+}
+@media(min-width:761px) and (max-width:1000px){
+  .occ-grid{grid-template-columns:repeat(2,1fr)}
+  .occ,.occ.flag,.occ.tall{grid-column:span 1;height:300px}
+}
+/* ── PHONES ── */
+@media(max-width:560px){
+  nav{padding:10px 16px}
+  .nav-r{gap:12px}
+  .enquire{display:none}
+  .book-now{padding:9px 15px;font-size:13px}
+  .brand .lwm{font-size:20px}
+  .chero .in{padding:104px 16px 48px}
+  .cta{gap:10px}
+  .foot-grid{grid-template-columns:1fr}
+  .foot-base{flex-direction:column;align-items:flex-start}
+  .eq-success .sct{flex-direction:column}
+  .eq-success .sct .btn-gold,.eq-success .sct .btn-ghost{width:100%}
+}
+@media(max-width:380px){
+  .brand .lwm{display:none}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+  #intro{display:none}
+}
+
+/* ── CORPORATE PAGE ── */
+.chero{position:relative;min-height:76vh;display:flex;align-items:center;overflow:hidden;border-bottom:1px solid var(--line2)}
+.chero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.chero .sc{position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,24,40,0.92) 0%,rgba(14,24,40,0.72) 48%,rgba(14,24,40,0.42) 100%)}
+[data-theme="light"] .chero .sc{background:linear-gradient(90deg,rgba(244,247,251,.96),rgba(244,247,251,.72) 50%,rgba(244,247,251,.34))}
+.chero .in{position:relative;z-index:3;max-width:1320px;margin:0 auto;padding:128px clamp(18px,5vw,68px) 64px;width:100%}
+.chero h1{font-family:'Fraunces',serif;font-weight:500;font-size:clamp(36px,5.6vw,66px);line-height:1.05;color:var(--text);max-width:780px;letter-spacing:-.01em}
+.chero h1 em{font-style:italic;color:var(--gold)}
+.chero p.cl{color:var(--dim);font-size:clamp(16px,1.9vw,19px);line-height:1.6;max-width:560px;margin:22px 0 0}
+.chero .cta{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+.lay-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.lay{border-radius:18px;background:var(--panel);border:1px solid var(--line2);overflow:hidden}
+.lay .diag{height:172px;background:var(--bg2);border-bottom:1px solid var(--line2);overflow:hidden}
+.lay .diag img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s ease}
+.lay:hover .diag img{transform:scale(1.05)}
+.lay .stage{width:62%;height:7px;border-radius:4px;background:linear-gradient(90deg,var(--gold2),var(--goldd));margin-bottom:6px}
+.lay .srow{display:flex;gap:5px;justify-content:center;align-items:center}
+.lay .seat{width:8px;height:8px;border-radius:2px;background:var(--muted);opacity:.6}
+.lay .sp{width:12px}
+.lay .tbl{width:26px;height:26px;border-radius:50%;border:1.5px solid var(--goldd);opacity:.75}
+.lay .li{padding:16px 18px}
+.lay .li .nm{font-family:'Fraunces',serif;font-weight:600;font-size:17px;color:var(--text)}
+.lay .li .cap{font-family:'JetBrains Mono';font-size:11px;color:var(--gold);margin-top:3px}
+.lay .li p{color:var(--dim);font-size:12.5px;line-height:1.45;margin-top:7px}
+.tech-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.tech{display:flex;gap:16px;padding:22px;border-radius:18px;background:var(--panel);border:1px solid var(--line2)}
+.tech .ic{width:46px;height:46px;flex:0 0 auto;border-radius:13px;background:rgba(124,164,214,.1);border:1px solid var(--line2);display:flex;align-items:center;justify-content:center;color:var(--gold)}
+.tech .ic svg{width:23px;height:23px}
+.tech h3{font-family:'Fraunces',serif;font-weight:600;font-size:18px;color:var(--text);margin-bottom:6px}
+.tech p{color:var(--dim);font-size:13.5px;line-height:1.55}
+.brand-grid{display:grid;grid-template-columns:1.05fr 0.95fr;gap:clamp(28px,5vw,56px);align-items:center}
+.brand-shot{position:relative;border-radius:20px;overflow:hidden;border:1px solid var(--line);min-height:420px}
+.brand-shot img{width:100%;height:100%;object-fit:cover;object-position:center 42%;position:absolute;inset:0}
+.brand-shot .bs{position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,24,40,.05),rgba(14,24,40,.5))}
+.brand-list{display:flex;flex-direction:column;gap:14px;margin-top:18px}
+.brand-list div{display:flex;gap:12px;color:var(--dim);font-size:15px;line-height:1.5;align-items:flex-start}
+.brand-list .ck{color:var(--gold);flex:0 0 auto;margin-top:2px}
+.brand-list .ck svg{width:18px;height:18px;display:block}
+.poc{display:grid;grid-template-columns:auto 1fr auto;gap:22px;align-items:center;padding:28px clamp(22px,4vw,40px);border-radius:22px;background:var(--panel2);border:1px solid var(--line)}
+.poc .av{width:64px;height:64px;border-radius:50%;background:var(--gold);display:flex;align-items:center;justify-content:center;font-family:'Fraunces',serif;font-weight:600;font-size:26px;color:#0E1828}
+.poc h3{font-family:'Fraunces',serif;font-weight:600;font-size:22px;color:var(--text);margin-bottom:5px}
+.poc p{color:var(--dim);font-size:14.5px;line-height:1.55;max-width:560px}
+.cta-band{text-align:center;max-width:680px;margin:0 auto;padding:clamp(40px,6vw,64px) 30px;border-radius:24px;background:var(--wine);border:1px solid var(--line)}
+[data-theme="light"] .cta-band{background:var(--wine)}
+.cta-band h2{font-family:'Fraunces',serif;font-weight:500;font-size:clamp(28px,4vw,46px);color:#fff;line-height:1.08;margin-bottom:14px}
+.cta-band h2 em{font-style:italic;color:var(--gold2)}
+.cta-band p{color:rgba(234,241,251,.85);font-size:16px;line-height:1.6;max-width:480px;margin:0 auto 26px}
+.cta-band .cbtns{display:flex;gap:13px;justify-content:center;flex-wrap:wrap}
+@media(max-width:980px){.lay-grid{grid-template-columns:repeat(2,1fr)}.brand-grid{grid-template-columns:1fr}.poc{grid-template-columns:auto 1fr;gap:16px}.poc .pbtn{grid-column:1/-1}}
+@media(max-width:760px){.lay-grid{grid-template-columns:1fr 1fr}.tech-grid{grid-template-columns:1fr}}
+
+/* ── THEME TOGGLE (sun shows in dark mode, moon shows in light mode) ── */
+.theme-toggle .ic-sun,.theme-toggle .ic-moon{display:none}
+[data-theme="dark"] .theme-toggle .ic-sun{display:block}
+[data-theme="light"] .theme-toggle .ic-moon{display:block}
+
+/* ── PHONE "VERIFY NOW" BUTTON + INLINE OTP (enquiry modal) ── */
+.eq-phone-row .verify-btn{flex:0 0 auto;padding:0 16px;border-radius:12px;border:1px solid var(--gold);background:transparent;color:var(--gold);font-family:'DM Sans';font-weight:700;font-size:13px;cursor:pointer;white-space:nowrap;transition:background .2s,color .2s}
+.eq-phone-row .verify-btn:hover{background:var(--gold);color:#0E1828}
+.eq-phone-row .verify-btn.ok{border-color:var(--emerald);color:var(--emerald);background:rgba(54,179,126,.12);cursor:default}
+.otp-inline{display:none;margin-top:14px;padding:16px;border-radius:14px;background:var(--bg2);border:1px solid var(--line2)}
+.otp-inline.show{display:block;animation:fadein .35s ease}
+.otp-inline .otp-to{margin-bottom:12px}
+.eq-optional-head{font-family:'DM Sans';font-weight:500;font-size:12px;color:var(--muted);margin:6px 0 12px}
+
+/* ── MANDATORY LEAD GATE — when opened automatically, it can't be dismissed ── */
+.eq-modal.mandatory .eq-x{display:none}
+
+</style>
+</head>
+<body>
+
+<!-- ════════════════════════════════════════════════════════════════════
+     📸 IMAGE GUIDE (Corporate page) — photos are local files in assets/gen/.
+     Swap a picture by replacing its `src="assets/gen/....jpg"`.
+     Swap points are tagged with « IMAGE: ... » comments:
+       CORPORATE HERO ........ big banner photo at the top (section .chero)
+       BRAND SHOT ............ "Your brand, everywhere" section photo
+     Logos: assets/parvv-logo-gold.png (dark) / parvv-logo-cream.png (light)
+     ════════════════════════════════════════════════════════════════════ -->
+
+<!-- ░░ NAV ░░ -->
+<nav id="nav">
+  <a href="index.html" class="brand" aria-label="Parvv home">
+    <span class="lmark"></span>
+    <span class="lwm">PARVV</span>
+  </a>
+  <div class="nav-r">
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="#types">Event Types</a>
+      <a href="#layouts">Layouts</a>
+      <a href="#tech">AV &amp; Power</a>
+      <a href="#confidence">The Fine Print</a>
+    </div>
+    <button class="icon-btn theme-toggle" onclick="toggleTheme()" aria-label="Toggle light / dark mode" title="Toggle light / dark mode">
+      <svg class="ic-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="ic-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg>
+    </button>
+    <button class="enquire" onclick="openEnquiry('Corporate Nav')">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="color:var(--gold)"><path d="M22 12.5a2 2 0 0 1-2 2H7l-4 4V6a2 2 0 0 1 2-2h15a2 2 0 0 1 2 2z"/></svg>
+      Enquire
+    </button>
+    <button class="book-now" onclick="openEnquiry('Corporate Book')">Book Now</button>
+  </div>
+</nav>
+
+<!-- ░░ HERO ░░ -->
+<header class="chero">
+  <!-- « IMAGE: CORPORATE HERO (the big banner photo at the top of this page) » — swap this src for a real corporate-event photo. -->
+  <img class="bg" src="assets/gen/corp-hero.jpg" alt="Corporate event hall">
+  <div class="sc"></div>
+  <div class="in">
+    <div class="hero-badge" style="margin-bottom:22px"><span class="dot"></span><span class="t">Parvv for Companies · Dombivali East</span></div>
+    <h1>Corporate events, run like <em>business</em> — not a gamble.</h1>
+    <p class="cl">A column-free 25,000 sq ft venue with the things companies actually check: clear pricing with GST, dependable AV and Wi-Fi, power backup, and one manager who owns your event end to end.</p>
+    <div class="cta">
+      <button class="btn-gold" onclick="openEnquiry('Corporate Hero')">Enquire for your company</button>
+      <button class="btn-ghost" onclick="scrollTo2('layouts')" style="background:rgba(14,24,40,0.4);backdrop-filter:blur(6px);border-color:rgba(234,241,251,0.4)">See the layouts</button>
+    </div>
+  </div>
+</header>
+
+<!-- ░░ TRUST ░░ -->
+<div class="trust">
+  <div class="trust-in">
+    <span><span style="width:7px;height:7px;border-radius:50%;background:var(--gold);display:inline-block"></span>Column-free hall</span>
+    <span class="sep">|</span><span>Up to 500 delegates</span>
+    <span class="sep">|</span><span>Power backup</span>
+    <span class="sep">|</span><span>High-speed Wi-Fi</span>
+    <span class="sep">|</span><span>200+ vehicle parking</span>
+    <span class="sep">|</span><span>GST invoicing</span>
+  </div>
+</div>
+
+<!-- ░░ EVENT TYPES ░░ -->
+<section id="types" class="sec wrap">
+  <div class="sec-head" data-reveal>
+    <span class="eyebrow">What We Host</span>
+    <h2>Built for the way <em>companies</em> gather</h2>
+    <p>Every corporate format needs something different. We've set up for all of them.</p>
+  </div>
+  <div class="choose-grid" data-reveal>
+    <div class="choose-card"><div class="choose-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><h3>Culture &amp; team events</h3><p>Offsites, town halls, festive parties and milestone celebrations that bring the whole company together.</p></div>
+    <div class="choose-card"><div class="choose-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2l2.4 7.4H22l-6 4.5 2.3 7.1L12 16.8 5.7 21l2.3-7.1-6-4.5h7.6z"/></svg></div><h3>Product launches</h3><p>A polished stage, big-screen reveals and media-ready lighting to put your product in the spotlight.</p></div>
+    <div class="choose-card"><div class="choose-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 3h20v14H2z"/><path d="M8 21h8M12 17v4"/></svg></div><h3>Trainings &amp; workshops</h3><p>Classroom or cluster seating, breakout space, projectors and reliable Wi-Fi for full-day sessions.</p></div>
+    <div class="choose-card"><div class="choose-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3M7 9h10M7 13h6"/></svg></div><h3>Conferences &amp; seminars</h3><p>Theatre seating for hundreds, professional sound and mics, registration desk and clear sightlines.</p></div>
+    <div class="choose-card"><div class="choose-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-3"/><path d="M9 9v.01M9 13v.01M9 17v.01"/></svg></div><h3>Annual general meetings</h3><p>Boardroom or banquet layouts with recording-friendly AV and a calm, formal setting for AGMs.</p></div>
+    <div class="choose-card"><div class="choose-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="6"/><path d="M8.5 13.5L7 22l5-3 5 3-1.5-8.5"/></svg></div><h3>Awards &amp; galas</h3><p>Banquet rounds, a grand stage and catering that makes your annual night feel genuinely special.</p></div>
+  </div>
+</section>
+
+<!-- ░░ LAYOUTS ░░ -->
+<section id="layouts" style="background:var(--bg2);border-top:1px solid var(--line2);border-bottom:1px solid var(--line2)">
+  <div class="sec wrap">
+    <div class="sec-head" data-reveal>
+      <span class="eyebrow">Seating &amp; Layouts</span>
+      <h2>A hall with <em>no pillars</em> in the way</h2>
+      <p>The whole room can see the stage — and we'll set it up however your event runs. A few of the layouts we do:</p>
+    </div>
+    <div class="lay-grid" data-reveal>
+      <div class="lay"><div class="diag"><img src="assets/gen/lay-theatre.jpg" alt="Theatre seating"></div><div class="li"><div class="nm">Theatre</div><div class="cap">Up to 500</div><p>Rows facing the stage — conferences, launches, town halls.</p></div></div>
+      <div class="lay"><div class="diag"><img src="assets/gen/lay-classroom.jpg" alt="Classroom seating"></div><div class="li"><div class="nm">Classroom</div><div class="cap">Up to 250</div><p>Desks with writing space — trainings &amp; workshops.</p></div></div>
+      <div class="lay"><div class="diag"><img src="assets/gen/lay-boardroom.jpg" alt="U-shape boardroom"></div><div class="li"><div class="nm">U-Shape / Boardroom</div><div class="cap">Up to 60</div><p>Face-to-face discussion — meetings &amp; AGMs.</p></div></div>
+      <div class="lay"><div class="diag"><img src="assets/gen/lay-rounds.jpg" alt="Banquet rounds"></div><div class="li"><div class="nm">Banquet rounds</div><div class="cap">Up to 400</div><p>Round tables — galas, awards &amp; dinners.</p></div></div>
+    </div>
+    <p class="tiers-note" data-reveal>Need a custom floor plan, registration zone or breakout area? <a onclick="openEnquiry('Corporate Layouts')">Tell us your run-of-show →</a></p>
+  </div>
+</section>
+
+<!-- ░░ AV / TECH / POWER ░░ -->
+<section id="tech" class="sec wrap">
+  <div class="sec-head" data-reveal>
+    <span class="eyebrow">Tech &amp; Power</span>
+    <h2>Nothing that <em>shuts down</em> mid-event</h2>
+    <p>The infrastructure companies expect — already in place and tested.</p>
+  </div>
+  <div class="tech-grid" data-reveal>
+    <div class="tech"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M11 5L6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a9 9 0 0 1 0 14"/></svg></div><div><h3>Sound, mics &amp; stage</h3><p>Professional PA system, wireless &amp; lapel mics, mixing desk and a modular stage with podium.</p></div></div>
+    <div class="tech"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div><div><h3>Projector, screen &amp; LED</h3><p>Large projection screen and LED panels for presentations, reveals and live AV — HDMI-ready.</p></div></div>
+    <div class="tech"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12.55a11 11 0 0 1 14 0M1.5 9a16 16 0 0 1 21 0M8.5 16.1a6 6 0 0 1 7 0"/><line x1="12" y1="20" x2="12" y2="20"/></svg></div><div><h3>Strong, dedicated Wi-Fi</h3><p>High-speed business Wi-Fi sized for hundreds of devices — for live demos, streaming and registration.</p></div></div>
+    <div class="tech"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div><div><h3>Power backup</h3><p>Generator backup across the venue so lights, AV and AC keep running — no awkward pauses.</p></div></div>
+  </div>
+</section>
+
+<!-- ░░ CONFIDENCE: pricing / safety / access / POC ░░ -->
+<section id="confidence" style="background:var(--bg2);border-top:1px solid var(--line2);border-bottom:1px solid var(--line2)">
+  <div class="sec wrap">
+    <div class="sec-head" data-reveal>
+      <span class="eyebrow">No Surprises</span>
+      <h2>The fine print, <em>up front</em></h2>
+      <p>The things procurement and admin teams ask — answered before you have to.</p>
+    </div>
+    <div class="choose-grid" data-reveal>
+      <div class="choose-card"><div class="choose-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div><h3>Clear pricing &amp; GST bills</h3><p>Itemised quotes with no hidden charges, proper GST tax invoices, and written payment &amp; cancellation terms agreed before you commit.</p></div>
+      <div class="choose-card"><div class="choose-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2l8 4v6c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Fire safety &amp; security</h3><p>Fire-safety NOC and equipment in place, trained security and controlled access, plus CCTV across the premises.</p></div>
+      <div class="choose-card"><div class="choose-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="4" r="2"/><path d="M5 8h14M12 6v6M9 21l3-7 3 7"/></svg></div><h3>Clean washrooms &amp; access</h3><p>Well-serviced washrooms, ramps and lift access for elderly or differently-abled guests — everyone gets in comfortably.</p></div>
+      <div class="choose-card"><div class="choose-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="7" r="4"/><path d="M5.2 20a7 7 0 0 1 13.6 0"/></svg></div><h3>One event manager</h3><p>A single point of contact from your company's side too — one person who owns timelines, vendors and the day itself.</p></div>
+      <div class="choose-card"><div class="choose-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 17V7h4a3 3 0 0 1 0 6H9"/></svg></div><h3>Parking &amp; valet</h3><p>200+ vehicle parking with valet on request — delegates and leadership arrive without the entrance jamming.</p></div>
+      <div class="choose-card"><div class="choose-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2a8 8 0 0 0-8 8c0 5.4 8 12 8 12s8-6.6 8-12a8 8 0 0 0-8-8z"/><circle cx="12" cy="10" r="3"/></svg></div><h3>Easy to reach</h3><p>Well-connected to Mumbai, Thane and Kalyan by road and rail, with hotels close by for out-station attendees.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ░░ YOUR BRAND ░░ -->
+<section class="sec wrap">
+  <div class="brand-grid" data-reveal>
+    <div>
+      <span class="eyebrow">Make It Yours</span>
+      <h2 style="font-family:'Fraunces',serif;font-weight:500;font-size:clamp(28px,4vw,46px);line-height:1.07;margin:14px 0 14px;color:var(--text)">Your brand, <em style="font-style:italic;color:var(--gold)">front and centre</em></h2>
+      <p style="color:var(--dim);font-size:16px;line-height:1.6;max-width:480px">It should look like your company's event — because it is. We make the space yours.</p>
+      <div class="brand-list">
+        <div><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg></span>Put up your banners, standees and logos across the stage and entrance.</div>
+        <div><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg></span>Brand the screens and backdrop with your colours and key visuals.</div>
+        <div><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg></span>Photography and videography welcome — capture and stream the whole event.</div>
+      </div>
+    </div>
+    <!-- « IMAGE: BRAND SHOT » -->
+    <div class="brand-shot"><img src="assets/gen/corp-brand.jpg" alt="Branded corporate stage"><div class="bs"></div></div>
+  </div>
+</section>
+
+<!-- ░░ SINGLE POC ░░ -->
+<section class="sec wrap" style="padding-top:0">
+  <div class="poc" data-reveal>
+    <div class="av">P</div>
+    <div>
+      <h3>One person handles the whole thing</h3>
+      <p>From first enquiry to the final invoice, your dedicated Parvv manager coordinates layout, AV, catering, vendors and timings — so your team runs the event, not the logistics.</p>
+    </div>
+    <button class="btn-gold pbtn" onclick="openEnquiry('Corporate POC')" style="white-space:nowrap">Meet your manager</button>
+  </div>
+</section>
+
+<!-- ░░ CTA BAND ░░ -->
+<section class="sec" style="padding-top:0">
+  <div class="cta-band" data-reveal>
+    <h2>Let's plan your <em>company's</em> next event</h2>
+    <p>Share your dates, headcount and format. Your number gets verified, then a dedicated manager sends a clear, GST-ready proposal.</p>
+    <div class="cbtns">
+      <button class="btn-gold" onclick="openEnquiry('Corporate CTA')">Send a corporate enquiry</button>
+      <button class="btn-ghost" onclick="openWhatsapp()" style="border-color:rgba(234,241,251,0.45);color:#fff">Talk on WhatsApp</button>
+    </div>
+  </div>
+</section>
+
+<!-- ░░ FOOTER ░░ -->
+<footer>
+  <div class="foot-grid">
+    <div>
+      <div class="foot-brand"><span class="lmark"></span><span class="lwm">PARVV</span></div>
+      <p>India's first tech-powered celebration ecosystem — connecting companies with a venue, vendors and a dedicated manager.</p>
+    </div>
+    <div class="foot-col">
+      <div class="h">CORPORATE</div>
+      <div class="links"><a href="#types">Event types</a><a href="#layouts">Layouts</a><a href="#tech">AV &amp; power</a><a href="#confidence">The fine print</a></div>
+    </div>
+    <div class="foot-col">
+      <div class="h">PARVV</div>
+      <div class="links"><a href="index.html">Home</a><a href="index.html#offer">What We Offer</a><a href="index.html#why">Why Parvv</a></div>
+    </div>
+    <div class="foot-col">
+      <div class="h">CONTACT</div>
+      <div class="links"><button onclick="openEnquiry('Corporate Footer')">Send an enquiry</button><button onclick="openWhatsapp()">WhatsApp us</button><span>hello@parvv.in</span><span>Phase 2 MIDC, Dombivali East, MH</span></div>
+    </div>
+  </div>
+  <div class="foot-base">
+    <span>© 2026 Parvv Technologies Pvt. Ltd. · All rights reserved.</span>
+    <span style="font-family:'JetBrains Mono'">GST-registered · Tax invoices provided</span>
+  </div>
+</footer>
+
+<!-- ░░ ENQUIRY MODAL (verified) ░░ -->
+<div class="eq-modal" id="eq-modal" onclick="closeEnquiry()">
+  <div class="eq-card" onclick="event.stopPropagation()">
+    <!-- ════ FORM PAGE — all details up front, single screen ════ -->
+    <div class="eq-page active" id="eq-form">
+      <div class="eq-hd">
+        <button class="eq-x" id="eq-close" onclick="closeEnquiry()">×</button>
+        <span class="ek">Enquire with Parvv</span>
+        <h3>Tell us about your event</h3>
+        <p>A few quick details and a dedicated Parvv events manager will reach out. We verify your number so we only call genuine companies.</p>
+      </div>
+      <div class="eq-body">
+        <!-- ── REQUIRED: name, email, phone (phone must be OTP-verified) ── -->
+        <div class="eq-grid2">
+          <div class="eq-f">
+            <label>Your name <span class="req">*</span></label>
+            <input type="text" id="f-name" placeholder="e.g. Rohan Mehta" autocomplete="name">
+            <div class="emsg" id="e-name"></div>
+          </div>
+          <div class="eq-f">
+            <label>Work email <span class="req">*</span></label>
+            <input type="email" id="f-email" placeholder="you@company.com" autocomplete="email">
+            <div class="emsg" id="e-email"></div>
+          </div>
+        </div>
+        <div class="eq-f full">
+          <label>Phone number <span class="req">*</span> <span class="opt">verify to confirm →</span></label>
+          <div class="eq-phone-row">
+            <input type="text" class="cc" value="+91" readonly>
+            <input type="tel" id="f-phone" placeholder="10-digit mobile" maxlength="10" autocomplete="tel" inputmode="numeric" style="flex:1" oninput="onPhoneInput()">
+            <button type="button" class="verify-btn" id="verify-btn" onclick="startPhoneVerify()">Verify now</button>
+          </div>
+          <div class="emsg" id="e-phone"></div>
+          <div class="otp-inline" id="otp-inline">
+            <p class="otp-to">Enter the 6-digit code sent to <strong id="otp-phone">+91 ……</strong></p>
+            <div class="otp-demo" id="otp-demo">Demo mode — your code is <strong id="otp-code-show">——————</strong></div>
+            <div class="otp-inputs" id="otp-inputs">
+              <input type="text" maxlength="1" inputmode="numeric">
+              <input type="text" maxlength="1" inputmode="numeric">
+              <input type="text" maxlength="1" inputmode="numeric">
+              <input type="text" maxlength="1" inputmode="numeric">
+              <input type="text" maxlength="1" inputmode="numeric">
+              <input type="text" maxlength="1" inputmode="numeric">
+            </div>
+            <div class="otp-msg" id="otp-msg"></div>
+            <div class="otp-resend">Didn't get it? <button type="button" id="otp-resend-btn" onclick="resendOtp()">Resend code</button> <span id="otp-timer"></span></div>
+          </div>
+        </div>
+
+        <!-- ── OPTIONAL: event, date, headcount, details (each field is tagged "optional") ── -->
+        <div class="eq-optional-head">The rest is optional</div>
+        <div class="eq-grid2">
+          <div class="eq-f">
+            <label>What's the event for? <span class="opt">optional</span></label>
+            <select id="f-event">
+              <option value="">Select type…</option>
+              <option>Conference / Seminar</option>
+              <option>Product launch</option>
+              <option>Training / Workshop</option>
+              <option>Annual day / AGM</option>
+              <option>Awards / Gala dinner</option>
+              <option>Company culture event</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="eq-f">
+            <label>Event date <span class="opt">optional</span></label>
+            <input type="date" id="f-date">
+          </div>
+        </div>
+        <div class="eq-f full">
+          <label>Number of guests <span class="opt">optional</span></label>
+          <div class="eq-chips" id="f-guests">
+            <button type="button" class="eq-chip" data-k="Up to 100" onclick="pickEqChip(this)">Up to 100</button>
+            <button type="button" class="eq-chip" data-k="100–250" onclick="pickEqChip(this)">100–250</button>
+            <button type="button" class="eq-chip" data-k="250–400" onclick="pickEqChip(this)">250–400</button>
+            <button type="button" class="eq-chip" data-k="400–500" onclick="pickEqChip(this)">400–500</button>
+            <button type="button" class="eq-chip" data-k="Not sure yet" onclick="pickEqChip(this)">Not sure yet</button>
+          </div>
+        </div>
+        <div class="eq-f full">
+          <label>Additional details <span class="opt">optional</span></label>
+          <textarea id="f-notes" placeholder="Run-of-show, AV needs, seating layout, catering, registration desk, branding…"></textarea>
+        </div>
+        <div class="eq-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg><span>Your number is used only to verify you and to reach you about this enquiry.</span></div>
+      </div>
+      <div class="eq-foot">
+        <span class="eq-foot-note" id="eq-foot-note" style="font-size:12.5px;color:var(--muted)">Verify your number to send</span>
+        <button class="btn-gold" onclick="submitEnquiry()">Send my enquiry</button>
+      </div>
+    </div>
+
+    <!-- ════ SUCCESS PAGE ════ -->
+    <div class="eq-page" id="eq-success-page">
+      <div class="eq-hd">
+        <span class="ek">Done</span>
+        <h3>You’re verified ✓</h3>
+        <p>Thank you — your enquiry is in. A dedicated manager will be in touch.</p>
+      </div>
+      <div class="eq-body">
+        <div class="eq-success">
+          <div class="verified-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Number verified</div>
+          <div class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <h3>Enquiry received, <span id="success-name">friend</span>!</h3>
+          <p>Your dedicated events manager has your details and will reach out shortly to confirm availability and a tailored quote. Want to fast-track it?</p>
+          <div class="sct">
+            <button class="btn-gold" onclick="sendToWhatsapp()">Send to WhatsApp</button>
+            <button class="btn-ghost" onclick="sendToEmail()">Email it instead</button>
+          </div>
+          <button onclick="closeEnquiry()" style="margin-top:16px;background:none;border:none;color:var(--muted);cursor:pointer;font-family:'DM Sans';font-weight:600;font-size:13.5px">Done for now</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ░░ The timed pop-up is now the centered, mandatory enquiry modal above (see the auto-open script). ░░ -->
+
+
+<script>
+'use strict';
+var WHATSAPP_NUMBER='919324299398';
+var ENQUIRY_EMAIL='hello@parvv.in';
+
+/* THEME (light by default, user-toggle, remembered across visits) */
+(function(){ var t='light'; try{ var s=localStorage.getItem('parvv-theme'); if(s==='dark'||s==='light') t=s; }catch(e){} document.documentElement.setAttribute('data-theme',t); })();
+function toggleTheme(){ var cur=document.documentElement.getAttribute('data-theme')==='dark'?'dark':'light'; var next=cur==='dark'?'light':'dark'; document.documentElement.setAttribute('data-theme',next); try{ localStorage.setItem('parvv-theme',next); }catch(e){} }
+
+/* NAV + SCROLL */
+var nav=document.getElementById('nav');
+window.addEventListener('scroll',function(){ nav.classList.toggle('sc',window.scrollY>40); },{passive:true});
+function scrollTo2(id){ var el=document.getElementById(id); if(el) window.scrollTo({top:el.getBoundingClientRect().top+window.scrollY-70,behavior:'smooth'}); }
+
+/* REVEAL */
+(function(){ var els=document.querySelectorAll('[data-reveal]');
+  if(window.matchMedia('(prefers-reduced-motion:reduce)').matches){ els.forEach(function(e){e.classList.add('in');}); return; }
+  var io=new IntersectionObserver(function(es){ es.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } }); },{threshold:0.12,rootMargin:'0px 0px -40px 0px'});
+  els.forEach(function(e){ io.observe(e); });
+})();
+
+/* WHATSAPP */
+function waOpen(msg){ window.open('https://wa.me/'+WHATSAPP_NUMBER+'?text='+encodeURIComponent(msg),'_blank'); }
+function openWhatsapp(){ waOpen("Hi Parvv! I'd like to enquire about a corporate event at the Dombivali East venue."); }
+
+/* ═══ ENQUIRY + OTP (front-end DEMO — see notes in index.html) ═══ */
+/* ── CONVERTKIT (provision — fill these to start sending leads). See index.html for full notes. ── */
+var CONVERTKIT_FORM_ID='';   // ConvertKit → your Form → Settings → numeric Form ID
+var CONVERTKIT_API_KEY='';   // ConvertKit → Account Settings → Advanced → API → "API Key"
+function sendToConvertKit(d){
+  if(!CONVERTKIT_FORM_ID||!CONVERTKIT_API_KEY){ console.log('[ConvertKit] not configured yet — captured lead (not sent):', d); return Promise.resolve(false); }
+  return fetch('https://api.convertkit.com/v3/forms/'+CONVERTKIT_FORM_ID+'/subscribe',{ method:'POST', headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({ api_key:CONVERTKIT_API_KEY, email:d.email, first_name:(d.name||'').split(' ')[0],
+      fields:{ last_name:(d.name||'').split(' ').slice(1).join(' '), phone:'+91'+(d.phone||''), event_type:d.event||'', event_date:d.date||'', guests:d.guests||'', details:d.notes||'', source:d.source||'' } })
+  }).then(function(r){ return r.ok; }).catch(function(e){ console.warn('[ConvertKit] error', e); return false; });
+}
+
+var EQ={ source:'', mandatory:false, done:false, phoneVerified:false, verifiedPhone:'', otp:'', data:{}, resendTimer:null, resendLeft:0 };
+function saveLead(d){ try{ localStorage.setItem('parvv-lead',JSON.stringify(d)); }catch(e){} }
+function loadLead(){ try{ return JSON.parse(localStorage.getItem('parvv-lead')||'null'); }catch(e){ return null; } }
+function openEnquiry(source, mandatory){ EQ.source=source||'Corporate'; EQ.mandatory=!!mandatory; EQ.done=false; var s=loadLead(); if(s) prefillEnquiry(s);
+  var m=document.getElementById('eq-modal'); m.classList.add('open'); m.classList.toggle('mandatory',EQ.mandatory); document.body.style.overflow='hidden'; showFormPage();
+  if(EQ.phoneVerified && document.getElementById('f-phone').value.trim()===EQ.verifiedPhone){ markPhoneVerifiedUI(); }
+  setTimeout(function(){ var n=document.getElementById('f-name'); if(n&&!n.value) n.focus(); },350); }
+function closeEnquiry(){ if(EQ.mandatory && !EQ.done) return; document.getElementById('eq-modal').classList.remove('open'); document.body.style.overflow=''; }
+function showFormPage(){ document.getElementById('eq-form').classList.add('active'); document.getElementById('eq-success-page').classList.remove('active'); }
+function showSuccessPage(){ document.getElementById('eq-form').classList.remove('active'); document.getElementById('eq-success-page').classList.add('active'); }
+function prefillEnquiry(d){ if(d.name)document.getElementById('f-name').value=d.name; if(d.email)document.getElementById('f-email').value=d.email; if(d.phone)document.getElementById('f-phone').value=d.phone; if(d.event)document.getElementById('f-event').value=d.event; if(d.date)document.getElementById('f-date').value=d.date; if(d.guests){ document.querySelectorAll('#f-guests .eq-chip').forEach(function(c){ c.classList.toggle('sel',c.getAttribute('data-k')===d.guests); }); } }
+function pickEqChip(el){ document.querySelectorAll('#f-guests .eq-chip').forEach(function(c){ c.classList.remove('sel'); }); el.classList.add('sel'); }
+function setErr(id,msg){ var e=document.getElementById(id); if(e)e.textContent=msg||''; var map={'e-name':'f-name','e-email':'f-email','e-phone':'f-phone'}; if(map[id]){ var f=document.getElementById(map[id]); if(f)f.classList.toggle('err',!!msg); } }
+function onPhoneInput(){ var p=document.getElementById('f-phone'); p.value=p.value.replace(/\D/g,''); setErr('e-phone',''); if(EQ.phoneVerified && p.value!==EQ.verifiedPhone){ resetPhoneVerify(); } }
+function validateDetails(){ var ok=true;
+  var name=document.getElementById('f-name').value.trim(), email=document.getElementById('f-email').value.trim(), phone=document.getElementById('f-phone').value.trim(), gEl=document.querySelector('#f-guests .eq-chip.sel');
+  ['e-name','e-email','e-phone'].forEach(function(i){ setErr(i,''); });
+  if(name.length<2){ setErr('e-name','Please enter your name'); ok=false; }
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){ setErr('e-email','Enter a valid email'); ok=false; }
+  if(!/^[6-9]\d{9}$/.test(phone)){ setErr('e-phone','Enter a valid 10-digit Indian mobile'); ok=false; }
+  else if(!EQ.phoneVerified || phone!==EQ.verifiedPhone){ setErr('e-phone','Tap “Verify now” to confirm your number'); ok=false; }
+  if(!ok) return null;
+  return { name:name,email:email,phone:phone,event:document.getElementById('f-event').value,date:document.getElementById('f-date').value,guests:gEl?gEl.getAttribute('data-k'):'',notes:document.getElementById('f-notes').value.trim(),source:EQ.source };
+}
+function generateOtp(){ return String(Math.floor(100000+Math.random()*900000)); }
+function showDemoCode(){ var el=document.getElementById('otp-code-show'); if(el) el.textContent=EQ.otp; }
+function startPhoneVerify(){ var phone=document.getElementById('f-phone').value.trim();
+  if(!/^[6-9]\d{9}$/.test(phone)){ setErr('e-phone','Enter a valid 10-digit Indian mobile'); return; }
+  setErr('e-phone',''); EQ.otp=generateOtp(); showDemoCode(); document.getElementById('otp-phone').textContent='+91 '+phone;
+  document.getElementById('otp-inline').classList.add('show');
+  document.querySelectorAll('#otp-inputs input').forEach(function(i){ i.value=''; i.classList.remove('err'); });
+  var m=document.getElementById('otp-msg'); m.textContent=''; m.className='otp-msg';
+  startResendTimer(); setTimeout(function(){ var f=document.querySelector('#otp-inputs input'); if(f) f.focus(); },200);
+}
+function readOtp(){ var v=''; document.querySelectorAll('#otp-inputs input').forEach(function(i){ v+=i.value; }); return v; }
+function verifyOtp(){ var entered=readOtp(), msg=document.getElementById('otp-msg');
+  if(entered.length<6){ msg.className='otp-msg err'; msg.textContent='Enter all 6 digits'; return; }
+  if(entered!==EQ.otp){ msg.className='otp-msg err'; msg.textContent='That code doesn’t match. Try again.'; document.querySelectorAll('#otp-inputs input').forEach(function(i){ i.classList.add('err'); }); return; }
+  EQ.phoneVerified=true; EQ.verifiedPhone=document.getElementById('f-phone').value.trim();
+  try{ localStorage.setItem('parvv-verified','1'); localStorage.setItem('parvv-phone',EQ.verifiedPhone); }catch(e){}
+  markPhoneVerifiedUI();
+}
+function markPhoneVerifiedUI(){ var msg=document.getElementById('otp-msg'); if(msg){ msg.className='otp-msg ok'; msg.textContent='Number verified ✓'; }
+  var vb=document.getElementById('verify-btn'); if(vb){ vb.classList.add('ok'); vb.textContent='Verified ✓'; vb.disabled=true; }
+  var fn=document.getElementById('eq-foot-note'); if(fn) fn.textContent='Number verified — ready to send';
+  clearInterval(EQ.resendTimer); setTimeout(function(){ var oi=document.getElementById('otp-inline'); if(oi) oi.classList.remove('show'); },1200);
+}
+function resetPhoneVerify(){ EQ.phoneVerified=false; EQ.verifiedPhone=''; var vb=document.getElementById('verify-btn'); if(vb){ vb.classList.remove('ok'); vb.textContent='Verify now'; vb.disabled=false; } var oi=document.getElementById('otp-inline'); if(oi) oi.classList.remove('show'); var fn=document.getElementById('eq-foot-note'); if(fn) fn.textContent='Verify your number to send'; }
+function submitEnquiry(){ var data=validateDetails(); if(!data) return; EQ.data=data; saveLead(data); EQ.done=true; sendToConvertKit(data); fillSuccess(); showSuccessPage(); }
+function resendOtp(){ if(EQ.resendLeft>0) return; EQ.otp=generateOtp(); showDemoCode(); var m=document.getElementById('otp-msg'); m.className='otp-msg ok'; m.textContent='New code sent.'; startResendTimer(); }
+function startResendTimer(){ EQ.resendLeft=30; var b=document.getElementById('otp-resend-btn'),t=document.getElementById('otp-timer'); clearInterval(EQ.resendTimer); b.disabled=true; t.textContent='('+EQ.resendLeft+'s)';
+  EQ.resendTimer=setInterval(function(){ EQ.resendLeft--; if(EQ.resendLeft<=0){ clearInterval(EQ.resendTimer); b.disabled=false; t.textContent=''; } else t.textContent='('+EQ.resendLeft+'s)'; },1000); }
+function fillSuccess(){ var fn=(EQ.data.name||'friend').split(' ')[0]; document.getElementById('success-name').textContent=fn; }
+function buildEnquiryMessage(){ var d=EQ.data,L=["New CORPORATE enquiry for Parvv — phone VERIFIED ✓"];
+  L.push('• Name: '+(d.name||'—')); L.push('• Phone: +91 '+(d.phone||'—')); L.push('• Email: '+(d.email||'—'));
+  if(d.event) L.push('• Event: '+d.event); if(d.date) L.push('• Date: '+new Date(d.date).toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'}));
+  if(d.guests) L.push('• Headcount: '+d.guests); if(d.notes) L.push('• Details: '+d.notes);
+  if(d.source) L.push('• Came via: '+d.source);
+  return L.join('\n');
+}
+function sendToWhatsapp(){ waOpen(buildEnquiryMessage()); }
+function sendToEmail(){ var subj='Parvv corporate enquiry — '+(EQ.data.name||'')+' ('+(EQ.data.event||'event')+')'; window.location.href='mailto:'+ENQUIRY_EMAIL+'?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(buildEnquiryMessage()); }
+(function(){ var box=document.getElementById('otp-inputs'); if(!box) return; var ins=box.querySelectorAll('input');
+  ins.forEach(function(inp,idx){
+    inp.addEventListener('input',function(){ this.value=this.value.replace(/\D/g,''); if(this.value&&idx<ins.length-1) ins[idx+1].focus(); if(readOtp().length===6) verifyOtp(); });
+    inp.addEventListener('keydown',function(e){ if(e.key==='Backspace'&&!this.value&&idx>0) ins[idx-1].focus(); if(e.key==='Enter') verifyOtp(); });
+    inp.addEventListener('paste',function(e){ e.preventDefault(); var t=((e.clipboardData||window.clipboardData).getData('text')||'').replace(/\D/g,'').slice(0,6); ins.forEach(function(x,i){ x.value=t[i]||''; }); if(t.length) ins[Math.min(t.length,5)].focus(); if(t.length===6) verifyOtp(); });
+  });
+})();
+(function(){ try{ if(localStorage.getItem('parvv-verified')==='1'){ EQ.phoneVerified=true; EQ.verifiedPhone=localStorage.getItem('parvv-phone')||''; } }catch(e){} var fd=document.getElementById('f-date'); if(fd) fd.setAttribute('min',new Date().toISOString().split('T')[0]); document.addEventListener('keydown',function(e){ if(e.key==='Escape') closeEnquiry(); }); })();
+
+/* AUTO LEAD-GATE POP-UP (centered + mandatory) — see index.html for notes */
+(function(){ function shown(){ try{ return sessionStorage.getItem('parvv-gate')==='1'; }catch(e){ return false; } } function mark(){ try{ sessionStorage.setItem('parvv-gate','1'); }catch(e){} } if(shown()) return;
+  try{ if(localStorage.getItem('parvv-verified')==='1') return; }catch(e){}
+  setTimeout(function(){ if(shown()) return; if(document.getElementById('eq-modal').classList.contains('open')) return; openEnquiry('Corporate auto pop-up', true); mark(); },12000);
+})();
+</script>
+
+</body>
+</html>
