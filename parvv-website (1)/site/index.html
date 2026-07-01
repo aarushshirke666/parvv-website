@@ -45,14 +45,14 @@ img{max-width:100%}
 @keyframes spinSlow{to{transform:rotate(360deg)}}
 
 /* ── LOGO INTRO (splash replacement) ── */
-#intro{position:fixed;inset:0;z-index:200;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:30px;background:#1E0A11;transition:opacity .7s ease,visibility .7s}
+#intro{position:fixed;inset:0;z-index:200;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;background:#1E0A11;transition:opacity .7s ease,visibility .7s}
 #intro.gone{opacity:0;visibility:hidden;pointer-events:none}
-#intro .ring{position:absolute;width:min(92vw,540px);aspect-ratio:1;border-radius:50%;border:1px solid var(--line2);opacity:0;animation:introRing 1.1s .15s cubic-bezier(.2,.7,.2,1) forwards}
+#intro .ring{position:absolute;width:min(78vw,420px);aspect-ratio:1;border-radius:50%;border:1px solid var(--line2);opacity:0;animation:introRing 1.1s .15s cubic-bezier(.2,.7,.2,1) forwards}
 @keyframes introRing{0%{transform:scale(.4);opacity:0}60%{opacity:.6}100%{transform:scale(1);opacity:.22}}
-#intro .mark{width:min(62vw,290px);aspect-ratio:1;background:url('assets/parvv-logo-gold.png') center/contain no-repeat;opacity:0;transform:scale(.78) rotate(-12deg);filter:drop-shadow(0 18px 50px rgba(0,0,0,.55));animation:introMark 1.25s .1s cubic-bezier(.2,.8,.2,1) forwards}
+#intro .mark{width:min(46vw,210px);aspect-ratio:1;background:url('assets/parvv-logo-gold.png') center/contain no-repeat;opacity:0;transform:scale(.78) rotate(-12deg);filter:drop-shadow(0 18px 50px rgba(0,0,0,.55));animation:introMark 1.25s .1s cubic-bezier(.2,.8,.2,1) forwards}
 @keyframes introMark{0%{opacity:0;transform:scale(.78) rotate(-12deg)}55%{opacity:1}100%{opacity:1;transform:scale(1) rotate(0)}}
-#intro .word{font-family:'Fraunces',serif;font-weight:600;font-size:clamp(34px,6.8vw,54px);letter-spacing:.34em;color:var(--gold);padding-left:.34em;opacity:0;animation:introWord .8s .8s ease forwards}
-#intro .tag{font-family:'JetBrains Mono';font-size:15px;letter-spacing:.3em;color:var(--muted);text-transform:uppercase;opacity:0;animation:introWord .8s 1.05s ease forwards}
+#intro .word{font-family:'Fraunces',serif;font-weight:600;font-size:clamp(26px,5vw,40px);letter-spacing:.34em;color:var(--gold);padding-left:.34em;opacity:0;animation:introWord .8s .8s ease forwards}
+#intro .tag{font-family:'JetBrains Mono';font-size:11px;letter-spacing:.3em;color:var(--muted);text-transform:uppercase;opacity:0;animation:introWord .8s 1.05s ease forwards}
 @keyframes introWord{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 #intro .skip{position:absolute;bottom:26px;right:28px;background:none;border:none;color:var(--muted);font-family:'JetBrains Mono';font-size:11px;letter-spacing:.15em;cursor:pointer;text-transform:uppercase;opacity:.7}
 #intro .skip:hover{color:var(--gold)}
@@ -119,14 +119,12 @@ section{position:relative}
 [data-reveal].in{opacity:1;transform:none}
 
 /* ── OCCASIONS (evened-out bento) ── */
-#occasions.wrap{max-width:1560px}
-#occasions.sec{padding-left:clamp(10px,2.5vw,34px);padding-right:clamp(10px,2.5vw,34px)}
 .occ-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;grid-auto-flow:dense}
-.occ{position:relative;border-radius:20px;overflow:hidden;cursor:pointer;border:1px solid var(--line2);grid-column:span 2;height:340px;text-decoration:none}
-.occ.flag{grid-column:span 4;height:404px}
-.occ.tall{height:404px}
+.occ{position:relative;border-radius:20px;overflow:hidden;cursor:pointer;border:1px solid var(--line2);grid-column:span 2;height:300px;text-decoration:none}
+.occ.flag{grid-column:span 4;height:360px}
+.occ.tall{height:360px}
 /* Corporate = one large two-wide tile that links to the Corporate page */
-.occ.corp-feature{grid-column:span 4;height:340px}
+.occ.corp-feature{grid-column:span 4;height:300px}
 .occ.corp-feature .badge{border-color:rgba(227,187,99,.55)}
 .occ.corp-feature .badge i{background:var(--gold)}
 .occ img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .9s ease}
@@ -519,7 +517,7 @@ label .opt{position:static;display:inline;margin-left:7px;padding:0;border:0;bac
 }
 @media(max-width:760px){
   .occ-grid{grid-template-columns:1fr}
-  .occ,.occ.flag,.occ.tall,.occ.corp-feature{grid-column:span 1;height:300px}
+  .occ,.occ.flag,.occ.tall,.occ.corp-feature{grid-column:span 1;height:280px}
   .foot-grid{grid-template-columns:1fr 1fr}
   .spec-strip{grid-template-columns:repeat(2,1fr)}
   .opt-grid{grid-template-columns:1fr}
@@ -538,8 +536,8 @@ label .opt{position:static;display:inline;margin-left:7px;padding:0;border:0;bac
 }
 @media(min-width:761px) and (max-width:1000px){
   .occ-grid{grid-template-columns:repeat(2,1fr)}
-  .occ,.occ.flag,.occ.tall{grid-column:span 1;height:340px}
-  .occ.corp-feature{grid-column:span 2;height:340px}   /* corporate stays full-width (both columns) */
+  .occ,.occ.flag,.occ.tall{grid-column:span 1;height:300px}
+  .occ.corp-feature{grid-column:span 2;height:300px}   /* corporate stays full-width (both columns) */
 }
 /* ── PHONES ── */
 @media(max-width:560px){
